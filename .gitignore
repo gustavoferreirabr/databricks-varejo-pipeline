@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Segredos e credenciais (NUNCA versionar)
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Dados locais (datasets não vão para o Git)
+data/
+*.csv
+*.parquet
+*.zip
+
+# Databricks
+.databricks/
+.bundle/
+
+# IDE e sistema operacional
+.vscode/
+.idea/
+.DS_Store
